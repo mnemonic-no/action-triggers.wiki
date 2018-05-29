@@ -1,1 +1,1 @@
-Welcome to the Action Triggers wiki!
+Welcome to the Action Triggers wiki! Start by reading the [introduction](https://github.com/mnemonic-no/act-triggers/wiki/Introduction) and the [application integration example](https://github.com/mnemonic-no/act-triggers/wiki/Application-Integration-Example).
